@@ -11,8 +11,6 @@ redirect_from:
 Lyuye Zhang is a Professor at **Nankai University**, China, which he joined in September 2026. He is a member of the research group led by Professor [Zheli Liu](https://cc.nankai.edu.cn/2021/0323/c13619a548877/page.htm), working with Professor [Sen Chen](https://sen-chen.github.io/), and affiliated with [NKSSecLab](https://nksseclab.github.io/). From 2024 to 2026, he was a Postdoctoral Research Fellow at **Nanyang Technological University**, Singapore. He received his Ph.D. from the College of Computing and Data Science of **Nanyang Technological University** in 2024, under the supervision of Professor [Yang Liu](https://personal.ntu.edu.sg/yangliu/). He obtained a Master of Engineering degree from Nanyang Technological University in 2018 and a Bachelor's degree in Telecommunications from Harbin Engineering University, China in 2016.
 
 
-* <span style="color:red">**I have one opening for a direct-entry Ph.D. student starting in 2027 Summer. Please contact me (lyuyezhang at gmail dot com) if you are interested as soon as possible.**</span>
-
 Research Interests
 ======
 My research focuses on **Software Supply Chain and Software Security**, with particular interest in the evolving risks introduced by LLMs, coding agents, tools, and external components.
@@ -24,6 +22,7 @@ My research focuses on **Software Supply Chain and Software Security**, with par
 
 News
 ======
+* <span style="color:red">Oct 2026: Our new preprint, "<a href="{{ '/papers/arxiv.pdf' | relative_url }}" style="color:inherit">ADLC: A Lifecycle Model for Governing Agentic Software Development</a>", proposes a lifecycle framework for human-steered, agent-executed software development. I recommend it to anyone interested in agentic software engineering!</span>
 * Sep 2026: Our paper "Beyond Similarity Scores: Evidence-Based Third-Party Library Detection for C/C++ Binaries" received a **Distinguished Paper Award at ISSTA 2026**.
 * Aug 2026: Our paper "Agent-Based Automated Remediation for Vulnerabilities in Maven Projects" is accepted by **OOPSLA 2026**.
 * Jul 2026: Our paper "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects" is accepted by **ASE 2026**.
@@ -69,6 +68,7 @@ News
 
 Selected Publications
 ======
+* **[Preprint]** Fangyuan Zhang, **Lyuye Zhang**, Lingling Fan, Sen Chen, Yang Liu, "ADLC: A Lifecycle Model for Governing Agentic Software Development". [PDF]({{ '/papers/arxiv.pdf' | relative_url }}).
 * **[CCF-A]** [OOPSLA 2026](https://oopsla26.hotcrp.com/u/0/paper/869) **Lyuye Zhang**, He Ye, Federica Sarro, Yuqiang Sun, Yang Liu, "Agent-Based Automated Remediation for Vulnerabilities in Maven Projects". Proceedings of the ACM on Programming Languages (PACMPL), OOPSLA 2026.
 * **[CCF-A]** [ASE 2026](https://conf.researchr.org/track/ase-2026/ase-2026-research-track) **Lyuye Zhang**, Chengwei Liu, Fangyuan Zhang, Yiran Zhang, Yuan Zhou, Yang Liu, "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects". 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
 * **[CCF-A]** [ASE 2026](https://conf.researchr.org/track/ase-2026/ase-2026-research-track) Jiaying Zhu, **Lyuye Zhang (corresponding author)**, Wenbo Guo, Yang Liu, "Latent Reuse in Agent Skills: Multi-modal Clone Detection at Ecosystem Scale". 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
