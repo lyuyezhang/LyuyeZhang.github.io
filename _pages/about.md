@@ -23,7 +23,10 @@ My research focuses on **Software Supply Chain and Software Security**, with par
 News
 ======
 * <span style="color:red">Oct 2026: Our new preprint, "<a href="{{ '/papers/arxiv.pdf' | relative_url }}" style="color:inherit">ADLC: A Lifecycle Model for Governing Agentic Software Development</a>", proposes a lifecycle framework for human-steered, agent-executed software development. I recommend it to anyone interested in agentic software engineering!</span>
+* Sep 2026: Our paper "[Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources](https://ieeexplore.ieee.org/document/11740712)" is accepted by **IEEE Transactions on Information Forensics and Security (TIFS)**.
 * Sep 2026: Our paper "Beyond Similarity Scores: Evidence-Based Third-Party Library Detection for C/C++ Binaries" received a **Distinguished Paper Award at ISSTA 2026**.
+
+<!--
 * Aug 2026: Our paper "Agent-Based Automated Remediation for Vulnerabilities in Maven Projects" is accepted by **OOPSLA 2026**.
 * Jul 2026: Our paper "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects" is accepted by **ASE 2026**.
 * Jul 2026: Our paper "Latent Reuse in Agent Skills: Multi-modal Clone Detection at Ecosystem Scale" is accepted by **ASE 2026**.
@@ -51,6 +54,7 @@ News
 * December 2022: Our paper "OSSFP: Precise and Scalable C/C++ Third-Party Library Detection using Fingerprinting Functions" was accepted by **ICSE2023**.
 * October 2022: Our paper "Has My Release Disobeyed Semantic Versioning? Static Detection Based on Semantic Differencing" received the **ACM SIGSOFT Distinguished Paper Award at ASE2022**.
 * July 2022: Our paper "Has My Release Disobeyed Semantic Versioning? Static Detection Based on Semantic Differencing for Java" was accepted by **ASE2022**!
+-->
 
 **Awards**
 ======
@@ -69,6 +73,7 @@ News
 Selected Publications
 ======
 * **[Preprint]** Fangyuan Zhang, **Lyuye Zhang**, Lingling Fan, Sen Chen, Yang Liu, "ADLC: A Lifecycle Model for Governing Agentic Software Development". [PDF]({{ '/papers/arxiv.pdf' | relative_url }}).
+* **[CCF-A]** [TIFS 2026](https://ieeexplore.ieee.org/document/11740712) Wenjing Dang, **Lyuye Zhang (equal)**, Lingxiao Wang, Kaixuan Li, Mengyao Zhao, Xiaohong Li, Sen Chen, "Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources". IEEE Transactions on Information Forensics and Security (TIFS), 2026.
 * **[CCF-A]** [OOPSLA 2026](https://oopsla26.hotcrp.com/u/0/paper/869) **Lyuye Zhang**, He Ye, Federica Sarro, Yuqiang Sun, Yang Liu, "Agent-Based Automated Remediation for Vulnerabilities in Maven Projects". Proceedings of the ACM on Programming Languages (PACMPL), OOPSLA 2026.
 * **[CCF-A]** [ASE 2026](https://conf.researchr.org/track/ase-2026/ase-2026-research-track) **Lyuye Zhang**, Chengwei Liu, Fangyuan Zhang, Yiran Zhang, Yuan Zhou, Yang Liu, "Implicit, Yet Impactful: Understanding Hidden Dependencies in Java Projects". 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
 * **[CCF-A]** [ASE 2026](https://conf.researchr.org/track/ase-2026/ase-2026-research-track) Jiaying Zhu, **Lyuye Zhang (corresponding author)**, Wenbo Guo, Yang Liu, "Latent Reuse in Agent Skills: Multi-modal Clone Detection at Ecosystem Scale". 41st IEEE/ACM International Conference on Automated Software Engineering (ASE 2026).
