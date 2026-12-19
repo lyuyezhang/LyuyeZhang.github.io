@@ -22,7 +22,7 @@ My research focuses on **Software Supply Chain and Software Security**, with par
 
 News
 ======
-* Our paper "[EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair](https://icse2027.hotcrp.com/u/0/paper/9833)" is accepted by **ICSE 2027**. I am a **co-corresponding author**.
+* Our paper "[EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair](https://icse2027.hotcrp.com/u/0/paper/9833)" is accepted by **ICSE 2027**.
 * <span style="color:red">Oct 2026: Our new preprint, "<a href="{{ '/papers/arxiv.pdf' | relative_url }}" style="color:inherit">ADLC: A Lifecycle Model for Governing Agentic Software Development</a>", proposes a lifecycle framework for human-steered, agent-executed software development. I recommend it to anyone interested in agentic software engineering!</span>
 * Sep 2026: Our paper "[Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources](https://ieeexplore.ieee.org/document/11740712)" is accepted by **IEEE Transactions on Information Forensics and Security (TIFS)**.
 
