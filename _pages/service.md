@@ -18,3 +18,7 @@ Programme Committee
 * **Internetware 2024** — Programme Committee
 * **MSR 2023** — Junior Programme Committee
 * **CCS 2023** — Artifact Evaluation Committee
+
+Reviewer
+======
+* **AAAI 2027** — Reviewer

@@ -72,6 +72,7 @@ News
 
 Selected Publications
 ======
+* **[CCF-A]** [ICSE 2027](https://icse2027.hotcrp.com/u/0/paper/9833) Fujie Zhou, Yang Wang, **Lyuye Zhang**, Hui Li, Wei Wang, Haoye Tian, "EviFix: Strategy-Constrained Evidence Reasoning for Automated Vulnerability Repair". ICSE 2027.
 * **[Preprint]** Fangyuan Zhang, **Lyuye Zhang**, Lingling Fan, Sen Chen, Yang Liu, "ADLC: A Lifecycle Model for Governing Agentic Software Development". [PDF]({{ '/papers/arxiv.pdf' | relative_url }}).
 * **[CCF-A]** [TIFS 2026](https://ieeexplore.ieee.org/document/11740712) Wenjing Dang, **Lyuye Zhang (equal)**, Lingxiao Wang, Kaixuan Li, Mengyao Zhao, Xiaohong Li, Sen Chen, "Synchronizing Key Aspects: Enhancing Vulnerability PoC Reports from Multiple Sources". IEEE Transactions on Information Forensics and Security (TIFS), 2026.
 * **[CCF-A]** [OOPSLA 2026](https://oopsla26.hotcrp.com/u/0/paper/869) **Lyuye Zhang**, He Ye, Federica Sarro, Yuqiang Sun, Yang Liu, "Agent-Based Automated Remediation for Vulnerabilities in Maven Projects". Proceedings of the ACM on Programming Languages (PACMPL), OOPSLA 2026.
